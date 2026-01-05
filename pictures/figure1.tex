@@ -1,0 +1,109 @@
+\begin{figure*}[t!] % [t!] 表示强制顶部对齐，figure* 表示跨双栏显示（如果是双栏论文）
+    \centering
+    
+    % ================== 列标题 (Column Headers) ==================
+    \begin{subfigure}{0.32\textwidth}
+        \centering
+        \textbf{Input \& Instruction} % 第一列标题
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.32\textwidth}
+        \centering
+        \textbf{OMG-LLaVA} % 第二列标题 (Baseline)
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.32\textwidth}
+        \centering
+        \textbf{MPR-CMA (Ours)} % 第三列标题 (你的模型)
+    \end{subfigure}
+    
+    \vspace{2mm} % 标题和图片之间的间距
+    
+    % ================== 第一行：方案 1 (相对位置/Between) ==================
+    % 1.1 输入图
+    \begin{subfigure}[t]{0.32\textwidth}
+        \centering
+        % 【替换下方文件名】：放你的原始图片
+        \includegraphics[width=\linewidth]{cup.png} 
+    \end{subfigure}
+    \hfill
+    % 1.2 OMG-LLaVA 结果
+    \begin{subfigure}[t]{0.32\textwidth}
+        \centering
+        % 【替换下方文件名】：放 OMG-LLaVA 的红色 Mask 结果图
+        \includegraphics[width=\linewidth]{cup_llava.png}
+    \end{subfigure}
+    \hfill
+    % 1.3 Sa2Va 结果
+    \begin{subfigure}[t]{0.32\textwidth}
+        \centering
+        % 【替换下方文件名】：放 Sa2Va 的绿色 Mask 结果图
+        \includegraphics[width=\linewidth]{cup_sa2va.png}
+    \end{subfigure}
+    
+    \vspace{1mm}
+    \parbox{\linewidth}{\small Prompt: Segment the mug \textbf{\textcolor{blue}{behind}} the laptop and the book.}
+    \vspace{3mm} % 行与行之间的间距
+    
+    % ================== 第二行：方案 3 (空间顺序/Ordering) ==================
+    % 2.1 输入图
+    \begin{subfigure}[t]{0.32\textwidth}
+        \centering
+        % 【替换下方文件名】
+        \includegraphics[width=\linewidth]{car.png}
+    \end{subfigure}
+    \hfill
+    % 2.2 OMG-LLaVA 结果
+    \begin{subfigure}[t]{0.32\textwidth}
+        \centering
+        % 【替换下方文件名】
+        \includegraphics[width=\linewidth]{car_llava.png}
+    \end{subfigure}
+    \hfill
+    % 2.3 Sa2Va 结果
+    \begin{subfigure}[t]{0.32\textwidth}
+        \centering
+        % 【替换下方文件名】
+        \includegraphics[width=\linewidth]{car_sa2va.png}
+    \end{subfigure}
+
+    \vspace{1mm}
+    \parbox{\linewidth}{\small Prompt: Segment the \textbf{\textcolor{blue}{second}} red car from the \textbf{\textcolor{blue}{right}}.}
+    \vspace{3mm} % 行与行之间的间距
+
+    % ================== 第三行：方案 7 (交互关系/Held by) ==================
+    % 3.1 输入图
+    \begin{subfigure}[t]{0.32\textwidth}
+        \centering
+        % 【替换下方文件名】
+        \includegraphics[width=\linewidth]{coffee.png}
+    \end{subfigure}
+    \hfill
+    % 3.2 OMG-LLaVA 结果
+    \begin{subfigure}[t]{0.32\textwidth}
+        \centering
+        % 【替换下方文件名】
+        \includegraphics[width=\linewidth]{coffee_llava.png}
+    \end{subfigure}
+    \hfill
+    % 3.3 Sa2Va 结果
+    \begin{subfigure}[t]{0.32\textwidth}
+        \centering
+        % 【替换下方文件名】
+        \includegraphics[width=\linewidth]{coffee_sa2va.png}
+    \end{subfigure}
+
+    \vspace{1mm}
+    \parbox{\linewidth}{\small Prompt: Segment the cup \textbf{\textcolor{blue}{held by}} the person in white.}
+
+    % ================== 总 Caption (图注) ==================
+    \caption{\textbf{Qualitative Comparison on Spatial Referring Segmentation.} 
+    We compare MPR-CMA with OMG-LLaVA across three challenging scenarios: 
+    (Top) Relative positioning, 
+    (Middle) Spatial ordering, and 
+    (Bottom) Human-object interaction. 
+    Key spatial instructions are highlighted in \textbf{\textcolor{blue}{blue}}. 
+    While the baseline struggles with precise spatial constraints, our model accurately localizes the target objects.}
+    \label{fig:qualitative_comparison}
+    
+\end{figure*}

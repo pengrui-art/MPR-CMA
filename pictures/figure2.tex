@@ -1,0 +1,8 @@
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=1.0\linewidth]{architecture.png} % 建议文件名与内容一致
+  \caption{
+    Overview of MPR-CMA. Text tokens are grouped into phrases and routed via top-k selection (orange path). A visual-only decoder pre-pass produces a mask prior that gates the cross-modal attention output (green path). A parallel FiLM branch provides channel-wise modulation (blue path). The language-conditioned features are decoded into the final segmentation mask. Right: interpretable outputs including routing scores and gate heatmaps.
+  }
+  \label{fig:overview}
+\end{figure}

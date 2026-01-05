@@ -1,0 +1,12 @@
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=1.0\linewidth]{concept.png}
+  \caption{
+    Illustration of the Mask-Biased Phrase-Routed Cross-Modal Adaptation (MPR-CMA) mechanism. 
+    (a) Baseline: Traditional broadcast fusion allows language features to uniformly influence the entire image, often leading to blurred relevance and noise from background clutter. 
+    (b) MPR-CMA (Ours): Our method introduces two key constraints: 
+    (1) Mask Prior (blue region), which restricts cross-modal attention to likely foreground areas derived from the visual backbone; 
+    and (2) Sparse Routing (orange arrows), which dynamically selects only the most informative text tokens (e.g., ``red car'', ``blue sign'') for fusion, filtering out irrelevant words.
+  }
+  \label{fig:mechanism}
+\end{figure}
